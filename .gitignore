@@ -1,0 +1,16 @@
+# Processing
+*.class
+*.jar
+*.log
+build/
+output/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+*.swp
+*.swo
+*~
